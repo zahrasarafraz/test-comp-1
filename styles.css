@@ -1,0 +1,140 @@
+/* styles.css  -  the look of PC Learner
+   Change the colors in :root and watch the whole app change. */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --navy: #0B1F3A;
+  --blue: #2563EB;
+  --blue-light: #DBEAFE;
+  --ink: #0F172A;
+  --muted: #64748B;
+  --line: #E2E8F0;
+  --card: #FFFFFF;
+}
+
+/* ---------- Text ---------- */
+h1, h2, h3, h4, p, li, label, button, [data-testid="stMetricValue"] {
+  font-family: 'Inter', 'Source Sans', sans-serif;
+}
+
+/* ---------- Page width ---------- */
+.block-container {
+  padding-top: 2rem;
+  max-width: 1100px;
+}
+
+/* ---------- Top banner on each page ---------- */
+.hero {
+  background: linear-gradient(135deg, #0B1F3A 0%, #1E3A8A 55%, #2563EB 100%);
+  padding: 2rem 2.2rem;
+  border-radius: 16px;
+  margin-bottom: 1.5rem;
+}
+.hero h1 {
+  color: #FFFFFF !important;
+  margin: 0 0 0.35rem 0;
+  padding: 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.hero p {
+  color: #DBEAFE !important;
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+/* ---------- Part title (icon + name) ---------- */
+.part-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.5rem 0 1rem 0;
+}
+.part-header .badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--blue-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+}
+.part-header h2 {
+  margin: 0;
+  padding: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.part-header p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* ---------- Colour-coded info cards (Learn page) ---------- */
+.info-card {
+  border-radius: 12px;
+  padding: 1.1rem 1.3rem;
+  margin-bottom: 1rem;
+  border-left: 5px solid;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+}
+.info-card h4 {
+  margin: 0 0 0.55rem 0;
+  padding: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.info-card p, .info-card li {
+  margin: 0 0 0.35rem 0;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.info-card ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.card-blue  { background: #EFF6FF; border-color: #2563EB; }
+.card-blue h4  { color: #1E40AF; }
+.card-amber { background: #FFFBEB; border-color: #F59E0B; }
+.card-amber h4 { color: #92400E; }
+.card-green { background: #ECFDF5; border-color: #10B981; }
+.card-green h4 { color: #065F46; }
+
+/* ---------- Cards (bordered containers, expanders, metrics) ---------- */
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stExpander"] details,
+[data-testid="stMetric"] {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+}
+[data-testid="stMetric"] {
+  padding: 1rem 1.2rem;
+}
+
+/* ---------- Buttons ---------- */
+.stButton > button {
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 0.55rem 1.5rem;
+}
+
+/* ---------- Sidebar ---------- */
+[data-testid="stSidebar"] {
+  background: var(--navy);
+}
+[data-testid="stSidebar"] * {
+  color: #E2E8F0 !important;
+}
+
+/* ---------- Hide the "Made with Streamlit" footer ---------- */
+footer {
+  visibility: hidden;
+}

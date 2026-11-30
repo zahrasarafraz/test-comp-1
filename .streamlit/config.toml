@@ -1,0 +1,10 @@
+# .streamlit/config.toml
+# Streamlit reads this file automatically. It sets the main colors of the app.
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"            # buttons, sliders, selected items
+backgroundColor = "#F4F6FA"         # page background
+secondaryBackgroundColor = "#E8EDF5"
+textColor = "#0F172A"
+font = "sans serif"
